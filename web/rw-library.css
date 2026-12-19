@@ -1,0 +1,24 @@
+.rw{font:14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;color:#243651;overflow-wrap:anywhere;text-align:left}
+.rw *{box-sizing:border-box}
+.rw a{color:#194fbb;text-decoration:underline;text-underline-offset:3px}
+.rw .rwTop{border-radius:16px;background:#153357;color:white;padding:20px 26px}
+.rw .rwTop h2{font-size:24px;color:white;margin:4px 0}
+.rw .rwTop p,.rw .rwTop small{color:#c6e6f7;margin:0}
+.rw summary{cursor:pointer;line-height:1.6}
+.rw .rwMethod{margin:14px 0;color:#465f80;padding:5px 0}
+.rw .rwFields{display:grid;grid-template-columns:1fr 1.35fr 1fr 1.2fr;gap:12px}
+.rw .rwFields label{min-width:0;font-weight:600;margin:0 0 10px}
+.rw select,.rw input,.rw button{border:1px solid #cfd9e7;border-radius:8px;background:#fff;color:#193c73;padding:9px;font:inherit;width:100%;min-width:0;display:block;cursor:pointer;margin-top:4px}
+.rw input{cursor:text}
+.rw .rwActions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.rw .rwActions b{margin-right:auto}
+.rw button{width:auto;font-size:13px;padding:7px 12px}
+.rw button:hover{background:#e4eeff}
+.rw #rwGuide{border-left:3px solid #327b96;padding:10px 14px;background:#e9f6f7;color:#21556b;margin-bottom:12px}
+.rw .rwCard{padding:15px 17px;background:white;border:1px solid #dbe3f0;border-radius:12px;margin:10px 0}
+.rw .rwCard summary{font-size:13px;color:#49617e}
+.rw .rwCard strong{display:block;font-size:15px;color:#1b2c47;padding-top:6px}
+.rw .rwCard[open]{border-color:#88adde}
+.rw .rwTag{background:#eaf1ff;border-radius:5px;padding:3px 8px;color:#134ca3;font-weight:600;margin-right:6px}
+.rw .rwCard p{margin:12px 0 4px}
+@media(max-width:760px){.rw .rwFields{grid-template-columns:1fr 1fr}.rw .rwTop{padding:16px}.rw .rwCard{padding:12px}.rw .rwActions b{width:100%}}

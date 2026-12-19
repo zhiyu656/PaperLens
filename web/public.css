@@ -1,0 +1,22 @@
+:root{font-size:16px;--soft:#52647e;--blue:#2255d5;--ink:#122749;--bg:#f4f7fc}
+header .wrap,main.wrap:has(.intro){max-width:1120px}
+.intro{padding:40px 0 23px}
+.intro h1{font-size:clamp(28px,3.7vw,40px);font-weight:720;letter-spacing:.015em}
+.intro p{margin-top:6px;font-size:16px}
+.intake.panel{border-radius:20px;max-width:none;padding:14px 14px 3px;box-shadow:0 10px 34px #1836690a}
+.drop{background:radial-gradient(ellipse at center,#eef5ff 24%,transparent 80%),radial-gradient(#c6d9f3 .8px,transparent 1px) 0 0/17px 17px,#f1f6ff;padding:26px 12px}
+.drop .primary{border-radius:10px;box-shadow:0 5px 12px #214daf25;font-size:16px;height:46px}
+.drop strong{font-size:21px}.drop small,.extensions{font-size:14px}
+.intake .hint{margin:5px auto 2px;text-align:center;font-size:13px}
+.intake .quick{padding:10px 0;gap:16px}
+.quick button,.books button{font-size:14px}
+.privacy{font-size:14px}
+.books{padding:16px;gap:12px;flex-wrap:wrap}
+.books .subtle{border:1px solid #dbe5f4;border-radius:9px;background:#f6f9ff;color:#1e499e}
+.books .subtle:first-child{color:#116458;background:#eff9f7;border-color:#cdeae4}
+.books small{color:var(--soft);font-size:14px}
+.checks>div{padding:0 14px}
+.checks b{font-size:15px}.checks small{font-size:13px}
+h2{font-size:19px}
+select:not([size]){appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='12'%3E%3Cpath d='M2 3l5 5 5-5' fill='none' stroke='%23526581' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:calc(100% - 10px) center;padding-right:32px}
+@media(max-width:740px){.intro{padding:28px 0 18px}.intro p{font-size:14px}.intake .quick{gap:4px}.books{justify-content:center}.drop strong{font-size:18px}.intake .hint{display:none}.crossSetting{flex-direction:column}.crossSetting select{width:95%;max-width:100%}.bar{gap:10px}.privacy{text-align:center;font-size:13px}.checks>div{padding:0 10px}.extensions{line-height:1.6}.intro p{max-width:300px;margin:7px auto}.sectionTitle h2{font-size:17px}}

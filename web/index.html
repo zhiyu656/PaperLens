@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="直接选择论文 PDF 和附件，在浏览器中核对图片、数据、代码和引文，生成可导出的审查报告。" />
+    <link rel="icon" href="logo.svg" />
+    <title>研鉴 PaperLens · 论文审查工作台</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="rw-library.css" />
+  <link rel="stylesheet" href="public.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <button class="brand" data-do="work">
+          <span class="logo" id="mark"></span>研鉴 <span>PaperLens</span>
+        </button>
+        <nav>
+          <button data-do="home">论文审查</button><button data-do="history">审查历史</button
+          ><button data-do="tools">核查工具</button>
+        </nav>
+        <div class="row actions">
+          <button class="icon" title="使用说明" data-do="help" id="help"></button
+          ><button class="primary" data-do="new" id="create"></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="main"><div class="intro"><h1>研鉴 PaperLens</h1><p>正在载入审查工具…</p><noscript>请启用 JavaScript。</noscript></div></main>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status"></div>
+    <script src="assets/icons.js"></script>
+    <script src="assets/umd/index.js"></script>
+    <script src="assets/pdfBundle.js"></script>
+    <script src="assets/workerBundle.js"></script>
+    <script src="checks.js"></script>
+    <script src="audit.js"></script>
+    <script src="sequence.js"></script>
+    <script src="analysis.js"></script>
+    <script src="sources.js"></script>
+    <script src="review.js"></script>
+    <script src="rw-data.js"></script>
+    <script src="rw-library.js"></script>
+    <script src="sample.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
