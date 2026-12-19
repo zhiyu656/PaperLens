@@ -1,0 +1,14 @@
+{
+  "name": "paperlens-v11",
+  "version": "11.0.0",
+  "private": true,
+  "description": "研鉴 PaperLens 论文审查与证据复核工作台",
+  "scripts": {
+    "check": "node build-rules.cjs",
+    "build": "node build-rules.cjs --write",
+    "test": "node build-rules.cjs && node verify-browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
